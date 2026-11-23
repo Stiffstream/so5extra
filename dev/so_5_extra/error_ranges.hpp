@@ -1,8 +1,7 @@
 /*!
  * \brief Ranges for error codes of each submodules.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 #if !defined( SO_5_EXTRA_ERROR_RANGES_HPP )
 #define SO_5_EXTRA_ERROR_RANGES_HPP
@@ -24,71 +23,61 @@ const int asio_thread_pool_errors = 20200;
 
 //! Starting point for errors of retained_msg_mbox submodule.
 /*!
- * \since
- * v.1.0.3
+ * \since v.1.0.3
  */
 const int retained_msg_mbox_errors = 20300;
 
 //! Starting point for errors of async_op submodule.
 /*!
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 const int async_op_errors = 20400;
 
 //! Starting point for errors of mboxes::proxy submodule.
 /*!
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int mboxes_proxy_errors = 20500;
 
 //! Starting point for errors of revocable_timer submodule.
 /*!
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int revocable_timer_errors = 20600;
 
 //! Starting point for errors of enveloped_msg submodule.
 /*!
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int enveloped_msg_errors = 20700;
 
 //! Starting point for errors of revocable_msg submodule.
 /*!
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int revocable_msg_errors = 20800;
 
 //! Starting point for errors of sync submodule.
 /*!
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 const int sync_errors = 20900;
 
 //! Starting point for errors of asio_one_thread submodule.
 /*!
- * \since
- * v.1.4.1
+ * \since v.1.4.1
  */
 const int asio_one_thread_errors = 21000;
 
 //! Starting point for errors of mboxes::unique_subscribers submodule.
 /*!
- * \since
- * v.1.4.1
+ * \since v.1.4.1
  */
 const int mboxes_unique_subscribers_errors = 21100;
 
 //! Starting point for errors of mboxes::round_robin submodule.
 /*!
- * \since
- * v.1.5.1.1
+ * \since v.1.5.1.1
  */
 const int mboxes_round_robin_errors = 21200;
 

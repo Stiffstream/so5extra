@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of time-unlimited asynchronous one-time operation.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 
 #if !defined( SO_5_EXTRA_ASYNC_OP_TIME_UNLIMITED_HPP )
@@ -77,8 +76,7 @@ namespace details
  * This is not a thread-safe type. It is beter and safer to work with
  * an object of that type inside an agent for which that object is created.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 class op_data_t : protected ::so_5::atomic_refcounted_t
 	{
@@ -384,8 +382,7 @@ class op_data_t : protected ::so_5::atomic_refcounted_t
 /*!
  * \brief An alias for smart pointer to operation data.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 template< typename Operation_Data >
 using op_shptr_t = ::so_5::intrusive_ptr_t< Operation_Data >;
@@ -427,8 +424,7 @@ using op_shptr_t = ::so_5::intrusive_ptr_t< Operation_Data >;
  * Please note that this template parameter is indended to be used for
  * debugging and testing purposes only.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 template< typename Operation_Data = details::op_data_t >
 class cancellation_point_t
@@ -657,8 +653,7 @@ class cancellation_point_t
  * point should be used only by agent which created it. And the definition
  * point can't be used inside thread-safe event handlers of that agent.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 template<
 	typename Operation_Data = details::op_data_t >
@@ -972,8 +967,7 @@ class definition_point_t
  * };
  * \endcode
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 [[nodiscard]] inline definition_point_t<details::op_data_t>
 make(

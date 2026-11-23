@@ -23,8 +23,7 @@ namespace errors {
 /*!
  * \brief An attempt to set delivery filter to round_robin mbox.
  *
- * \since
- * v.1.0.1
+ * \since v.1.0.1
  */
 const int rc_delivery_filter_cannot_be_used_on_round_robin_mbox =
 		so_5::extra::errors::mboxes_round_robin_errors;

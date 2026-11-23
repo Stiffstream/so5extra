@@ -41,8 +41,7 @@ namespace reusable = ::so_5::env_infrastructures::st_reusable_stuff;
 
 //! A short name for namespace with common stuff.
 /*!
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 namespace asio_common = ::so_5::extra::env_infrastructures::asio::common;
 
@@ -198,8 +197,7 @@ struct disp_ds_name_parts_t final
  * \tparam Activity_Tracker a type of activity tracker to be used
  * for run-time statistics.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 template< typename Activity_Tracker >
 class default_dispatcher_t final

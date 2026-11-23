@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of collecting mbox.
  *
- * \since
- * v.1.0.1
+ * \since v.1.0.1
  */
 
 #if !defined( SO_5_EXTRA_MBOXES_COLLECTING_MBOX_HPP )
@@ -37,8 +36,7 @@ namespace errors {
 /*!
  * \brief An attempt to make subscription to collecting_mbox.
  *
- * \since
- * v.1.0.1
+ * \since v.1.0.1
  */
 const int rc_subscribe_event_handler_be_used_on_collecting_mbox =
 		so_5::extra::errors::collecting_mbox_errors;
@@ -46,8 +44,7 @@ const int rc_subscribe_event_handler_be_used_on_collecting_mbox =
 /*!
  * \brief An attempt to set delivery filter to collecting_mbox.
  *
- * \since
- * v.1.0.1
+ * \since v.1.0.1
  */
 const int rc_delivery_filter_cannot_be_used_on_collecting_mbox =
 		so_5::extra::errors::collecting_mbox_errors + 1;
@@ -55,8 +52,7 @@ const int rc_delivery_filter_cannot_be_used_on_collecting_mbox =
 /*!
  * \brief An attempt to send a message or signal of different type.
  *
- * \since
- * v.1.0.1
+ * \since v.1.0.1
  */
 const int rc_different_message_type =
 		so_5::extra::errors::collecting_mbox_errors + 2;
@@ -303,8 +299,7 @@ class collected_messages_bunch_t final
  *
  * Original value of \a what is returned in \a what is not an envelope.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 inline optional< message_ref_t >
 detect_message_to_store( message_ref_t what )
@@ -809,8 +804,7 @@ struct constexpr_size_traits_t
 		 * \brief A special mixin which must be used in actual type of
 		 * messages_collected message for cases when signals are collected.
 		 *
-		 * \since
-		 * v.1.0.2
+		 * \since v.1.0.2
 		 */
 		class signals_collected_mixin_type
 			{

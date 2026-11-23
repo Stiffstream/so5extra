@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of unique_subscribers mbox.
  *
- * \since
- * v.1.5.0
+ * \since v.1.5.0
  */
 
 #if !defined( SO_5_EXTRA_MBOXES_UNIQUE_SUBSCRIBERS_HPP )
@@ -41,8 +40,7 @@ namespace errors {
  *
  * \deprecated Since v.1.6.0 there is no such error code.
  *
- * \since
- * v.1.5.0
+ * \since v.1.5.0
  */
 const int rc_subscription_exists =
 		so_5::extra::errors::mboxes_unique_subscribers_errors;

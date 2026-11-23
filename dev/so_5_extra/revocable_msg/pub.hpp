@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of revocable messages.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 
 #if !defined( SO_5_EXTRA_REVOCABLE_MSG_PUB_HPP )
@@ -37,8 +36,7 @@ namespace errors {
  * first and it can't be changed after enveloping the payload into
  * the special envelope.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int rc_mutabilty_of_envelope_cannot_be_changed =
 	so_5::extra::errors::revocable_msg_errors + 1;
@@ -49,8 +47,7 @@ const int rc_mutabilty_of_envelope_cannot_be_changed =
  * should be used only with messages, signals and envelopes.
  * Service requests can't be enveloped by this type of envelope.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int rc_invalid_payload_kind =
 	so_5::extra::errors::revocable_msg_errors + 2;
@@ -74,8 +71,7 @@ namespace details {
  * and invocation_type_t::enveloped_msg.
  * Service requests are not supported.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 class envelope_t final : public so_5::enveloped_msg::envelope_t
 	{
@@ -201,8 +197,7 @@ struct delivery_id_maker_t;
  * call methods of that class (like revoke() or has_been_revoked()) from
  * different threads at the same time.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 class delivery_id_t final
 	{
@@ -419,8 +414,7 @@ struct instantiator_and_sender
  * the revocable message will be revoked automatically just right after
  * send() returns.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  *
  */
 template< typename Message, typename Target, typename... Args >
@@ -461,8 +455,7 @@ send(
  * the revocable message will be revoked automatically just right after
  * send() returns.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message, typename Target >
 [[nodiscard]]
@@ -510,8 +503,7 @@ send(
  * the revocable message will be revoked automatically just right after
  * send() returns.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message, typename Target >
 [[nodiscard]]

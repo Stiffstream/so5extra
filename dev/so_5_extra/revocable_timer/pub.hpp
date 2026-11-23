@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of revocable timers
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 
 #if !defined( SO_5_EXTRA_REVOCABLE_TIMER_PUB_HPP )
@@ -41,8 +40,7 @@ namespace details {
  *
  * Just a synonim for so_5::extra::revocable_msg::details::envelope_t.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 using envelope_t = so_5::extra::revocable_msg::details::envelope_t;
 
@@ -105,8 +103,7 @@ struct timer_id_maker_t;
  * call methods of that class (like revoke() or is_active()) from
  * different threads at the same time.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 class timer_id_t final
 	{
@@ -375,8 +372,7 @@ struct instantiator_and_sender
  * \tparam Target can be so_5::agent_t, so_5::mbox_t or so_5::mchain_t.
  * \tparam Args list of arguments for Message's constructor.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message, typename Target, typename... Args >
 [[nodiscard]] timer_id_t
@@ -441,8 +437,7 @@ send_periodic(
  * \attention
  * Values of \a pause and \a period should be non-negative.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message >
 [[nodiscard]]
@@ -497,8 +492,7 @@ send_periodic(
  * \attention
  * Values of \a pause and \a period should be non-negative.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message >
 [[nodiscard]]
@@ -553,8 +547,7 @@ send_periodic(
  * \attention
  * Values of \a pause and \a period should be non-negative.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message, typename Target >
 [[nodiscard]] timer_id_t
@@ -634,8 +627,7 @@ send_periodic(
  * \tparam Target can be so_5::agent_t, so_5::mbox_t or so_5::mchain_t.
  * \tparam Args list of arguments for Message's constructor.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message, typename Target, typename... Args >
 [[nodiscard]] timer_id_t
@@ -686,8 +678,7 @@ send_delayed(
  *
  * \tparam Message type of message or signal to be sent.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message >
 [[nodiscard]] timer_id_t
@@ -739,8 +730,7 @@ send_delayed(
  *
  * \tparam Message type of message or signal to be sent.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message, typename Target >
 [[nodiscard]] timer_id_t

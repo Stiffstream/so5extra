@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of fixed-size mchain.
  *
- * \since
- * v.1.4.0
+ * \since v.1.4.0
  */
 
 #if !defined( SO_5_EXTRA_MCHAINS_FIXED_SIZE_HPP )
@@ -37,8 +36,7 @@ namespace details
  * \brief Implementation of demands queue for fixed-size message chain with
  * "static" storage.
  *
- * \since
- * v.1.4.0
+ * \since v.1.4.0
  */
 template< std::size_t Size >
 class demand_queue_t

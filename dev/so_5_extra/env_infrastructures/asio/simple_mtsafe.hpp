@@ -203,8 +203,7 @@ struct disp_ds_name_parts_t final
  * \tparam Activity_Tracker a type of activity tracker to be used
  * for run-time statistics.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 template< typename Activity_Tracker >
 class default_dispatcher_t final

@@ -2,8 +2,7 @@
  * \file
  * \brief Various details for implementation of async operations.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 
 #if !defined( SO_5_EXTRA_ASYNC_OP_DETAILS_HPP )

@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of simple mbox proxy.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 
 #if !defined( SO_5_EXTRA_MBOXES_PROXY_HPP )
@@ -29,8 +28,7 @@ namespace errors {
  * A proxy-mbox uses underlying mbox and delegates all actions to that mbox.
  * Because of that underlying mbox can't be nullptr.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int rc_nullptr_as_underlying_mbox =
 		::so_5::extra::errors::mboxes_proxy_errors + 1;
@@ -126,8 +124,7 @@ const int rc_nullptr_as_underlying_mbox =
  * \endcode
  * And that's all.
  *
- * \since
- * v.5.5.23
+ * \since v.5.5.23
  */
 class simple_t : public ::so_5::abstract_message_box_t
 	{

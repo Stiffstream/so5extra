@@ -3,8 +3,7 @@
  * \brief Variuos send functions for simplification of sending
  * enveloped messages.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 
 #if !defined( SO_5_EXTRA_ENVELOPED_MSG_SEND_FUNCTIONS_HPP )
@@ -45,8 +44,7 @@ namespace details {
  * the object to empty state. If envelope() is called in empty state
  * an exeception is thrown.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 class payload_holder_t final
 	{
@@ -257,8 +255,7 @@ class payload_holder_t final
  * 		.send_periodic_to(a1, 10s, 30s);
  * \endcode
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 template< typename Message, typename... Args >
 [[nodiscard]]

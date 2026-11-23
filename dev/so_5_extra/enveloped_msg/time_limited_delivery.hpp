@@ -2,8 +2,7 @@
  * \file
  * \brief An implementation of time_limited_delivery envelope.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 
 #if !defined( SO_5_EXTRA_ENVELOPED_MSG_TIME_LIMITED_DELIVERY_HPP )
@@ -48,8 +47,7 @@ namespace enveloped_msg {
  * 		.send_to(destination);
  * \endcode
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 class time_limited_delivery_t final : public just_envelope_t
 	{

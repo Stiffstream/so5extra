@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of Asio's Thread Pool dispatcher.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 
 #if !defined( SO_5_EXTRA_DISP_ASIO_THREAD_POOL_HPP )
@@ -56,8 +55,7 @@ const int rc_io_context_is_not_set =
 /*!
  * \brief Parameters for %asio_thread_pool dispatcher.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class disp_params_t
 	:	public ::so_5::disp::reuse::work_thread_activity_tracking_flag_mixin_t< disp_params_t >
@@ -192,8 +190,7 @@ class actual_dispatcher_iface_t;
  * This class contains a minimum that is necessary for implementation
  * of dispatcher_handle class.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 class basic_dispatcher_iface_t
 	:	public std::enable_shared_from_this<actual_dispatcher_iface_t>
@@ -237,8 +234,7 @@ class dispatcher_handle_maker_t;
 /*!
  * \brief A handle for %asio_thread_pool dispatcher.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 class [[nodiscard]] dispatcher_handle_t
 	{
@@ -331,8 +327,7 @@ class [[nodiscard]] dispatcher_handle_t
 		 * \attention
 		 * An attempt to call this method on empty handle is UB.
 		 *
-		 * \since
-		 * v.1.3.0
+		 * \since v.1.3.0
 		 */
 		[[nodiscard]]
 		disp_binder_shptr_t
@@ -375,8 +370,7 @@ namespace impl {
 /*!
  * \brief Type of atomic counter for counting waiting demands.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 using demands_counter_t = std::atomic< std::size_t >;
 
@@ -386,8 +380,7 @@ using demands_counter_t = std::atomic< std::size_t >;
 /*!
  * \brief An actual interface of thread pool dispatcher.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 class actual_dispatcher_iface_t : public basic_dispatcher_iface_t
 	{
@@ -430,8 +423,7 @@ using actual_dispatcher_shptr_t =
  * };
  * \endcode
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 template< class T >
 class thread_local_ptr_holder_t
@@ -473,8 +465,7 @@ thread_local T * thread_local_ptr_holder_t<T>::m_ptr = nullptr;
  * work_thread_t. And should implement on_demand() method for
  * actual demands processing.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class work_thread_t : private thread_local_ptr_holder_t< work_thread_t >
 	{
@@ -582,8 +573,7 @@ class work_thread_t : private thread_local_ptr_holder_t< work_thread_t >
  * \brief An implementation of work thread stuff for the case when
  * thread activity tracking is not needed.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class work_thread_without_activity_tracking_t final : public work_thread_t
 	{
@@ -610,8 +600,7 @@ class work_thread_without_activity_tracking_t final : public work_thread_t
  * Because of that a work thread must call setup_thread_id() method
  * before use of activity collector.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class work_thread_activity_collector_t
 	{
@@ -684,8 +673,7 @@ class work_thread_activity_collector_t
  * \brief An implementation of work thread stuff for the case when
  * thread activity tracking must be used.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class work_thread_with_activity_tracking_t final : public work_thread_t
 	{
@@ -723,8 +711,7 @@ class work_thread_with_activity_tracking_t final : public work_thread_t
  * \brief Basic part of implementation of a binder for %asio_thread_pool
  * dispatcher.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 class basic_binder_impl_t
 	:	public disp_binder_t
@@ -796,8 +783,7 @@ class basic_binder_impl_t
  * ::asio::io_context::strand & strand() noexcept;
  * \endcode
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 template< typename Derived >
 class binder_template_t
@@ -853,8 +839,7 @@ class binder_template_t
 /*!
  * \brief An implementation of binder that uses an external strand object.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 class binder_with_external_strand_t final
 	: public binder_template_t< binder_with_external_strand_t >
@@ -885,8 +870,7 @@ class binder_with_external_strand_t final
  *
  * This own strand object will be a part of the binder object.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 class binder_with_own_strand_t final
 	: public binder_template_t< binder_with_own_strand_t >
@@ -919,8 +903,7 @@ class binder_with_own_strand_t final
  * - launch_work_threads();
  * - wait_work_threads().
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class basic_dispatcher_skeleton_t : public actual_dispatcher_iface_t
 	{
@@ -1050,8 +1033,7 @@ class basic_dispatcher_skeleton_t : public actual_dispatcher_iface_t
 		/*!
 		 * \brief Data source for run-time monitoring of whole dispatcher.
 		 *
-		 * \since
-		 * v.1.0.2
+		 * \since v.1.0.2
 		 */
 		class disp_data_source_t
 			:	public ::so_5::stats::source_t
@@ -1066,8 +1048,7 @@ class basic_dispatcher_skeleton_t : public actual_dispatcher_iface_t
 				/*!
 				 * Will receive actual value in start() method.
 				 *
-				 * \since
-				 * v.1.3.0
+				 * \since v.1.3.0
 				 */
 				::so_5::stats::repository_t * m_stats_repo{ nullptr };
 
@@ -1184,8 +1165,7 @@ class basic_dispatcher_skeleton_t : public actual_dispatcher_iface_t
  * It also provides static method run_work_thread() which must be called
  * at the beginnig of work thread.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class dispatcher_skeleton_without_thread_activity_tracking_t
 	:	public basic_dispatcher_skeleton_t
@@ -1232,8 +1212,7 @@ class dispatcher_skeleton_without_thread_activity_tracking_t
  * It provides static method run_work_thread() which must be called
  * at the beginnig of work thread.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 class dispatcher_skeleton_with_thread_activity_tracking_t
 	:	public basic_dispatcher_skeleton_t
@@ -1246,8 +1225,7 @@ class dispatcher_skeleton_with_thread_activity_tracking_t
 		 * \brief Actual data source type for dispatcher with
 		 * work thread activity tracking.
 		 *
-		 * \since
-		 * v.1.0.2
+		 * \since v.1.0.2
 		 */
 		class actual_disp_data_source_t
 			:	public disp_data_source_t
@@ -1362,8 +1340,7 @@ class dispatcher_skeleton_with_thread_activity_tracking_t
  * It expected to be dispatcher_skeleton_with_thread_activity_tracking_t or
  * dispatcher_skeleton_without_thread_activity_tracking_t.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 template<
 	typename Traits,
@@ -1482,8 +1459,7 @@ class dispatcher_handle_maker_t
  * \brief A helper function for detecting default thread count for
  * thread pool.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 inline std::size_t
 default_thread_pool_size()
@@ -1506,8 +1482,7 @@ default_thread_pool_size()
  * It is left empty intentionally to have a possibility to extend it later, in
  * some future version.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 struct default_traits_t
 	{
@@ -1554,8 +1529,7 @@ struct default_traits_t
  * \tparam Traits Type with traits for a dispatcher. For the requirements
  * for \a Traits type see the section "Requirements for traits type" above.
  *
- * \since
- * v.1.0.2
+ * \since v.1.0.2
  */
 template< typename Traits = default_traits_t >
 [[nodiscard]]

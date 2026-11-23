@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of synchronous operations on top of SObjectizer.
  *
- * \since
- * v.1.3.0
+ * \since v.1.3.0
  */
 
 #if !defined( SO_5_EXTRA_SYNC_PUB_HPP )

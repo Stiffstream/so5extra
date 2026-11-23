@@ -1,8 +1,7 @@
 /*!
  * \file Implementation of broadcasting mbox.
  *
- * \since
- * v.1.3.1
+ * \since v.1.3.1
  */
 
 #if !defined( SO_5_EXTRA_MBOXES_BROADCAST_HPP )
@@ -54,8 +53,7 @@ namespace broadcast
  * using my_broadcast_mbox = so_5::extra::mboxes::broadcast::fixed_mbox_template_t< std::array<so_5::mbox_t, 10> >;
  * \endcode
  *
- * \since
- * v.1.3.1
+ * \since v.1.3.1
  */
 template< typename Container = std::vector<mbox_t> >
 class fixed_mbox_template_t final : public abstract_message_box_t

@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of mbox which holds last sent message.
  *
- * \since
- * v.1.0.3
+ * \since v.1.0.3
  */
 
 #if !defined( SO_5_EXTRA_MBOXES_RETAINED_MSG_HPP )
@@ -68,8 +67,7 @@ namespace details {
  * \tparam Lock_Type type of object to be used for thread-safety (like
  * std::mutex or so_5::null_mutex_t).
  *
- * \since
- * v.1.0.3
+ * \since v.1.0.3
  */
 template<
 	typename Traits,
@@ -113,8 +111,7 @@ using subscriber_info_t =
  *
  * This type is intended to be used as a container for such data.
  *
- * \since
- * v.1.0.3
+ * \since v.1.0.3
  */
 struct messages_table_item_t
 	{
@@ -161,8 +158,7 @@ struct messages_table_item_t
  *
  * This data type doesn't depend on any template parameters.
  *
- * \since
- * v.1.0.3
+ * \since v.1.0.3
  */
 struct template_independent_mbox_data_t
 	{
@@ -199,8 +195,7 @@ struct template_independent_mbox_data_t
  * \tparam Tracing_Base base class with implementation of message
  * delivery tracing methods.
  *
- * \since
- * v.1.0.3
+ * \since v.1.0.3
  */
 template<
 	typename Config,
@@ -590,8 +585,7 @@ struct default_traits_t {};
  * retained message mbox content. This must be a DefaultConstructible
  * type with interface which allows to use Lock_Type with std::lock_guard.
  *
- * \since
- * v.1.0.3
+ * \since v.1.0.3
  */
 template<
 	typename Traits = default_traits_t,

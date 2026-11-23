@@ -2,8 +2,7 @@
  * \file
  * \brief An implementation of just_envelope_t class.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 
 #if !defined( SO_5_EXTRA_ENVELOPED_MSG_JUST_ENVELOPE_HPP )
@@ -69,8 +68,7 @@ namespace enveloped_msg {
  * \note
  * This class is not Copyable nor Moveable.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 class just_envelope_t : public so_5::enveloped_msg::envelope_t
 	{

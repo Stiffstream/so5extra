@@ -2,8 +2,7 @@
  * \file
  * \brief Error codes for enveloped_msg submodule.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 
 #if !defined( SO_5_EXTRA_ENVELOPED_MSG_ERRORS_HPP )
@@ -25,8 +24,7 @@ namespace errors {
  * flag from the enveloped payload. This mutability flag can't be changed
  * after construction of envelope.
  *
- * \since
- * v.1.2.0
+ * \since v.1.2.0
  */
 const int rc_mutabilty_of_envelope_cannot_be_changed =
 	::so_5::extra::errors::enveloped_msg_errors + 1;
@@ -43,8 +41,8 @@ const int rc_mutabilty_of_envelope_cannot_be_changed =
  * // This call will lead to rc_empty_payload_holder error.
  * payload.envelope<another_envelope_type>().send_to(...);
  * \endcode
- * \since
- * v.1.2.0
+ *
+ * \since v.1.2.0
  */
 const int rc_empty_payload_holder =
 	::so_5::extra::errors::enveloped_msg_errors + 2;

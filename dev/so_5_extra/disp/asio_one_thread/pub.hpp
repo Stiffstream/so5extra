@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of Asio's One Thread dispatcher.
  *
- * \since
- * v.1.4.1
+ * \since v.1.4.1
  */
 
 #if !defined( SO_5_EXTRA_DISP_ASIO_ONE_THREAD_PUB_HPP )
@@ -204,8 +203,7 @@ class dispatcher_handle_maker_t;
 /*!
  * \brief A handle for %asio_one_thread dispatcher.
  *
- * \since
- * v.1.4.1
+ * \since v.1.4.1
  */
 class [[nodiscard]] dispatcher_handle_t
 	{
@@ -288,8 +286,7 @@ namespace impl {
 /*!
  * \brief Type of atomic counter for counting waiting demands.
  *
- * \since
- * v.1.4.1
+ * \since v.1.4.1
  */
 using demands_counter_t = std::atomic< std::size_t >;
 
@@ -699,8 +696,7 @@ class dispatcher_template_t final : public actual_disp_binder_t
 		/*!
 		 * \brief Data source for run-time monitoring of whole dispatcher.
 		 *
-		 * \since
-		 * v.1.4.1
+		 * \since v.1.4.1
 		 */
 		class disp_data_source_t : public stats::source_t
 			{
@@ -852,8 +848,7 @@ create_dispatcher(
  * It is left empty intentionally to have a possibility to extend it later, in
  * some future version.
  *
- * \since
- * v.1.4.1
+ * \since v.1.4.1
  */
 struct default_traits_t
 	{
@@ -901,8 +896,7 @@ struct default_traits_t
  * \tparam Traits Type with traits for a dispatcher. For the requirements
  * for \a Traits type see the section "Requirements for traits type" above.
  *
- * \since
- * v.1.4.1
+ * \since v.1.4.1
  */
 template< typename Traits = default_traits_t >
 dispatcher_handle_t

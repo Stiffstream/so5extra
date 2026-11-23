@@ -2,8 +2,7 @@
  * \file
  * \brief Implementation of time-limited asynchronous one-time operation.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 
 #if !defined( SO_5_EXTRA_ASYNC_OP_TIME_LIMITED_HPP )
@@ -66,8 +65,7 @@ namespace details {
  * It requires special attention: content of op_data_t must
  * be cleared by owners of op_data_t instances.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 class op_data_t : protected ::so_5::atomic_refcounted_t
 	{
@@ -626,8 +624,7 @@ using op_shptr_t = ::so_5::intrusive_ptr_t< Operation_Data >;
  * Please note that this template parameter is indended to be used for
  * debugging and testing purposes only.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 template< typename Operation_Data = details::op_data_t >
 class cancellation_point_t
@@ -771,8 +768,7 @@ namespace details
  * Most of methods are declared as protected to be used only in
  * derived class.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 template< typename Operation_Data >
 class msg_independent_part_of_definition_point_t
@@ -1073,8 +1069,7 @@ class msg_independent_part_of_definition_point_t
  * point should be used only by agent which created it. And the definition
  * point can't be used inside thread-safe event handlers of that agent.
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 template<
 	typename Message,
@@ -1538,8 +1533,7 @@ class definition_point_t
  * };
  * \endcode
  *
- * \since
- * v.1.0.4
+ * \since v.1.0.4
  */
 template< typename Message >
 [[nodiscard]] definition_point_t< Message >
