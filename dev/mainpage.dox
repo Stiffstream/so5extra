@@ -5,6 +5,8 @@
  *
  * \subsection so_5_extra_v1_6_5 v.1.6.5
  *
+ * The minimal C++ standard is now C++20.
+ *
  * Adaptation to SObjectizer-5.8.7.
  *
  * New stuff in so_5::extra::sync that uses C++20 coroutines to simplify
